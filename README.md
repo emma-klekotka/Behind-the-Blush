@@ -1,7 +1,7 @@
 # Behind The Blush
 A project for HackBeanPot 2026
 
-DevPost: [https://devpost.com/software/gnome-trip](https://devpost.com/software/behind-the-blush)
+DevPost: [https://devpost.com/software/behind-the-blush](https://devpost.com/software/behind-the-blush)
 
 An AI powered shopping assistant that allows users to make informed decisions about the makeup and skincare products they're buying. 
 
